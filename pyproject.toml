@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading_ai_bot"
+version = "0.1.0"
+description = "A reinforcement learning trading bot for OpenEnv"
+dependencies = [
+    "pandas",
+    "numpy",
+    "yfinance",
+    "gymnasium",
+    "openai",
+    "fastapi",
+    "uvicorn",
+    "openenv"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["env.py"]

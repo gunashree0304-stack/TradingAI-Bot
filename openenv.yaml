@@ -1,0 +1,8 @@
+version: "1.0"
+environment:
+  name: "TradingAI-Bot"
+  type: "trading"
+  entry_point: "env:TradingAIEnv"
+  observation_space: "Box"
+  action_space: "Discrete(3)"
+  render_modes: ["human"]
